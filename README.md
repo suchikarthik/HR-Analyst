@@ -12,7 +12,8 @@ In this project, I developed an interactive HR Analytics Dashboard using Power B
 - Total Columns: 37
 - Data Source: Excel
 - Tool: Power BI
-- 
+
+-<a href="https://github.com/suchikarthik/HR-Analyst/blob/main/HR_Analytics-4.csv">Dataset</a> 
 
 The dataset includes employee details, departments, job roles, salaries, experience, job satisfaction, and attrition information.
 
